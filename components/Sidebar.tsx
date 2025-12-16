@@ -8,7 +8,7 @@ import { usePathname } from "next/navigation";
 const Sidebar = () => {
   const pathname = usePathname();
   return (
-    <section className="sticky left-0 top-0  h-screen w-fit lg:w-64 max-sm:hidden flex flex-col justify-between bg-dark-1 text-white p-6 pt-28">
+    <section className="sticky left-0 top-0  h-screen w-fit lg:w-64 max-sm:hidden flex flex-col justify-between bg-gray-500 text-white p-6 pt-28">
       <div className="flex flex-col gap-6">
         {sidebarLinks.map((link) => {
           const isActive =

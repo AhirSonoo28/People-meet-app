@@ -9,7 +9,7 @@ import "react-datepicker/dist/react-datepicker.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "peoplemeet",
+  title: "Meetify",
   description: "Video Conferencing web application",
   icons: {
     icon: "/logo.png",

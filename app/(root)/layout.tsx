@@ -3,7 +3,7 @@ import { Metadata } from "next";
 import { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "PeopleMeet",
+  title: "Meetify",
   description: "Video Conferencing web application",
   icons: {
     icon: "/logo.png",
