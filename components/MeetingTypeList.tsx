@@ -79,7 +79,7 @@ const MeetingTypeList = () => {
         title="New Meeting"
         desc="Setup a new recording"
         handleClick={() => setMeetingState("isInstantMeeting")}
-        className="bg-orange-400/80"
+        className="bg-orange-600/80"
       />
       <MeetingCard
         icon={User}
@@ -87,7 +87,7 @@ const MeetingTypeList = () => {
         title="Join Meeting"
         desc="Via invitation link"
         handleClick={() => setMeetingState("isJoiningMeeting")}
-        className="bg-green-400/80"
+        className="bg-green-600/80"
       />
       <MeetingCard
         icon={Calendar}
@@ -95,7 +95,7 @@ const MeetingTypeList = () => {
         title="Schedule Meeting"
         desc="Plan your meeting"
         handleClick={() => setMeetingState("isSchedulingMeeting")}
-        className="bg-purple-400/80"
+        className="bg-purple-600/80"
       />
       <MeetingCard
         icon={Video}
@@ -103,7 +103,7 @@ const MeetingTypeList = () => {
         title="View Recordings"
         desc="Meeting recordings"
         handleClick={() => router.push("/recordings")}
-        className="bg-blue-400/80"
+        className="bg-blue-600/80"
       />
       {!callDetails ? (
         <MeetingModal

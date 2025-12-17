@@ -27,7 +27,7 @@ const HomePage = () => {
           <UpcomingMeeting />
           <span className="flex flex-col gap-2">
             <h1 className="text-3xl lg:text-5xl font-bold">{formattedTime}</h1>
-            <p className="text-lg font-medium lg:text-xl text-gray-300">
+            <p className="text-lg font-medium lg:text-xl text-gray-100">
               {formattedDate}
             </p>
           </span>
